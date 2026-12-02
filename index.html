@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surrey Policing Record — Surrey Police evidence archive: FOI, MARAC and arrest data</title>
+<title>Surrey Policing Record — Surrey Police evidence archive: FOI, arrest, complaint and MARAC data</title>
 <meta name="description" content="Public evidence archive on Surrey Police built from Freedom of Information responses and official statistics: MARAC referrals, arrests of women, complaint suspensions and evidence retention.">
 <link rel="canonical" href="https://policing-the-basics.github.io/Policing_The_Basics/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Surrey Policing Record">
-<meta property="og:title" content="Surrey Policing Record — Surrey Police evidence archive: FOI, MARAC and arrest data">
+<meta property="og:title" content="Surrey Policing Record — Surrey Police evidence archive: FOI, arrest, complaint and MARAC data">
 <meta property="og:description" content="Public evidence archive on Surrey Police built from Freedom of Information responses and official statistics: MARAC referrals, arrests of women, complaint suspensions and evidence retention.">
 <meta property="og:url" content="https://policing-the-basics.github.io/Policing_The_Basics/">
 <meta name="twitter:card" content="summary">
@@ -135,6 +135,10 @@
   .foi-list li a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rule);}
   .foi-list li a:hover{color:var(--teal-deep); border-bottom-color:var(--teal);}
   .foi-list li strong{font-weight:600;}
+  nav.top{flex-wrap:wrap; row-gap:8px;}
+  ol.chain{margin:0 0 22px; padding-left:22px; max-width:66ch;}
+  ol.chain li{margin-bottom:10px; font-size:15.5px;}
+  @media (max-width:520px){.wrap{padding-left:18px !important; padding-right:18px !important;}}
 </style>
 </head>
 <body>
@@ -150,29 +154,38 @@
       <a href="complaints.html">Complaints</a>
       <a href="getting-answers.html">Getting answers</a>
       <a href="foi.html">All findings</a>
+      <a href="about.html">About</a>
     </nav>
   </div>
 </header>
 
 <main>
   <section class="hero wrap">
-    <div class="eyebrow">Lead finding — verified against source, 20 Jul 2026</div>
-    <h1 class="hero-title">Surrey Police makes a smaller share of MARAC referrals than police across England and Wales.</h1>
-    <p class="hero-sub">Every figure on this site is drawn from a named, dated record: an FOI response, a published ONS or Home Office data table, or a court judgment. Where the document is public it is linked at the point it's used. FOI responses that are not published online are held on file and cited by reference number. Where a figure has been corrected during our own analysis, that correction is shown, not hidden.</p>
-    <p style="margin:-8px 0 30px;"><a href="findings.html" style="font-family:'IBM Plex Mono','SF Mono',monospace; font-size:13px; border-bottom:1.5px solid var(--amber); padding-bottom:2px;">→ Start with the full picture: five findings, headline to raw data</a></p>
+    <div class="eyebrow">Lead finding</div>
+    <h1 class="hero-title" style="max-width:22ch;">Who checks whether an arrest in Surrey was necessary? On the evidence so far, nobody.</h1>
+    <p class="hero-sub" style="max-width:62ch;">In the year to June 2025, 14,307 Surrey arrests cited “prompt and effective investigation” as the reason arrest was necessary. The High Court has twice found Surrey arrests unlawful where that reason was relied on without real, case-specific grounds. Six bodies could check whether officers record such grounds. This is what each has said or done.</p>
+    <ol class="chain">
+      <li><strong>Surrey Police</strong> “expects” officers to add specific reasons. It has carried out no internal reviews or reports on whether they do.</li>
+      <li><strong>The Police and Crime Commissioner</strong> has “no evidence” of a problem, and in 2022 pointed to a Custody Scrutiny Panel “which reviews custody records”.</li>
+      <li><strong>The Custody Scrutiny Panel</strong> decided in September 2023 not to scrutinise custody records, and left that to the Independent Custody Visitors.</li>
+      <li><strong>The custody visitors’ national association</strong> says “the necessity for arrest falls outside of the remit of independent custody visitors”.</li>
+      <li><strong>The police watchdog (IOPC)</strong> holds no criteria for judging it and no audits of it.</li>
+      <li><strong>The inspectorate (HMICFRS)</strong> saw weak explanations of arrest necessity in Surrey custody in 2021 and made no recommendation.</li>
+    </ol>
+    <p style="margin:0 0 34px;"><a href="arrests.html" style="font-family:'IBM Plex Mono','SF Mono',monospace; font-size:13px; border-bottom:1.5px solid var(--amber); padding-bottom:2px;">→ The sources for each answer, the law and the court cases: Arrests</a></p>
 
     <div class="exhibit">
       <div class="exhibit-cell flag">
-        <div class="who">Surrey Police</div>
-        <div class="num">49.1<small>%</small></div>
-        <div class="caption">of MARAC cases referred by police</div>
-        <div class="stamp">ONS DA-TOOL · TABLE 19</div>
+        <div class="who">A suspended complaint</div>
+        <div class="num">128<small>days</small></div>
+        <div class="caption">median recorded length of a complaint suspension</div>
+        <div class="stamp">FOI 003861/25</div>
       </div>
       <div class="exhibit-cell">
-        <div class="who">England &amp; Wales average</div>
-        <div class="num">63.6<small>%</small></div>
-        <div class="caption">of MARAC cases referred by police</div>
-        <div class="stamp">ONS DA-TOOL · TABLE 19</div>
+        <div class="who">The footage</div>
+        <div class="num">30–31<small>days</small></div>
+        <div class="caption">before body-worn video and custody CCTV are deleted, with no published procedure for saving them when a complaint is made</div>
+        <div class="stamp">FOI 000736/25 · BWV POLICY 1133</div>
       </div>
     </div>
   </section>
@@ -223,25 +236,8 @@
     </div>
   </section>
 
-  <section class="wrap" id="foi-summary">
-    <div class="section-head">
-      <h2>What Surrey Police's own FOI answers show</h2>
-      <div class="section-tag">Freedom of Information · Surrey Police, PCC and IOPC</div>
-    </div>
-    <p class="lede" style="margin-bottom:22px;">Freedom of Information responses from Surrey Police, the Surrey Police and Crime Commissioner and the IOPC, read together, raise ten concerns, grouped on this site into five areas.</p>
-    <ol class="foi-list">
-        <li><a href="getting-answers.html#contradicted"><strong>Surrey Police FOI refusals contradicted by its own later answers</strong></a><br><span>It said Regulation 40 complaint suspensions couldn't be searched (12,114 records, 1,000+ hours), then listed them case by case six weeks later. It said no MARAC audit was held while its own intranet cited one.</span></li>
-        <li><a href="domestic-abuse.html#not-recorded"><strong>No record of whether complainants are domestic abuse victims</strong></a><br><span>Surrey Police's Professional Standards database has no field for domestic abuse victim status, and missed MARAC referrals aren't recorded unless they lead to disciplinary action.</span></li>
-        <li><a href="video-evidence.html"><strong>Body-worn video deleted after 30 days, custody CCTV overwritten after 31</strong></a><br><span>There is no published procedure for preserving BWV or custody CCTV footage when a complaint is made, and no log of custody CCTV deletions.</span></li>
-        <li><a href="complaints.html"><strong>132 complaints suspended under Regulation 40, only 11 reviewed by the IOPC</strong></a><br><span>Complaints about Surrey Police were frozen under Regulation 40 between 2021 and 2025, some for years, with very little outside review. Inspectors found three of nine cases that required referral to the IOPC were missed.</span></li>
-        <li><a href="arrests.html"><strong>Surrey Police has never checked whether 14,000 arrests a year were properly justified</strong></a><br><span>They cite "prompt and effective investigation", a reason the High Court has twice found insufficient on its own in Surrey cases (TL 2017, ALK 2025). Surrey only "expects" officers to add specific reasons and has never audited whether they do. The PCC says it has "no evidence" of a problem, the IOPC holds no criteria or audits for checking, and inspectors flagged weak Code G explanations in 2021 but made no recommendation.</span></li>
-        <li><a href="getting-answers.html#late"><strong>FOI requests delayed, refused or labelled "vexatious"</strong></a><br><span>Requests about evidence, complaints and arrest powers took up to eight months to answer; one was never answered. The Information Commissioner served Surrey with an enforcement notice over its FOI backlog in 2024.</span></li>
-        <li><a href="arrests.html#cost"><strong>False imprisonment and unlawful arrest payouts rising</strong></a><br><span>Surrey Police's civil claim payouts rose from £110,281 in 2021/22 to £407,687 in 2023/24; false imprisonment claims settled rose from 3 to 12 a year.</span></li>
-        <li><a href="arrests.html#women"><strong>Arrests of women up 68% in three years</strong></a><br><span>Surrey arrested 2,208 women in 2024/25, up from 1,316 in 2021/22. Arrests of men rose 34%; nationally, arrests of women rose 26%.</span></li>
-        <li><a href="domestic-abuse.html#dropped"><strong>More cases dropped despite a named suspect and a willing victim</strong></a><br><span>The share of Surrey crimes closed for "evidential difficulties" with a supportive victim rose from 14.0% in 2021/22 to 19.4% in 2025/26, while the national rate stayed at about 15% and neighbouring forces fell.</span></li>
-        <li><a href="getting-answers.html#own-records"><strong>A person's requests for their own records refused three times while a complaint was open</strong></a><br><span>Surrey Police refused one person's subject access requests in full in January 2025, October 2025 and January 2026, citing a live investigation, then the person's own complaint, then "legal matters".</span></li>
-    </ol>
-    <p style="margin-top:18px;"><a class="enter" href="foi.html">See all ten concerns on one page →</a></p>
+  <section class="wrap" style="padding-bottom:10px;">
+    <p><a class="enter" href="foi.html">All ten concerns on one page, as an index to the evidence →</a> &nbsp; <a class="enter" href="about.html">Who writes this and how it is sourced →</a></p>
   </section>
 </main>
 
@@ -265,7 +261,7 @@
 <footer>
   <div class="wrap">
     <hr class="rule">
-    Compiled from public records under the Freedom of Information Act 2000 and published ONS/Home Office statistics. Corrections: contact via site owner. Last updated 2 Dec 2026.
+    Compiled from public records under the Freedom of Information Act 2000 and published ONS/Home Office statistics. Researched and written by Paul Wheeler. Corrections: see <a href="about.html">About</a>. Last updated 2 Dec 2026.
   </div>
 </footer>
 

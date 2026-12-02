@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About this site — who writes it and how it is sourced | Surrey Policing Record</title>
+<meta name="description" content="Who writes the Surrey Policing Record, where its figures come from, what it does and does not claim, and how to send a correction.">
+<link rel="canonical" href="https://policing-the-basics.github.io/Policing_The_Basics/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Surrey Policing Record">
+<meta property="og:title" content="About this site — who writes it and how it is sourced">
+<meta property="og:url" content="https://policing-the-basics.github.io/Policing_The_Basics/about.html">
+<style>
+  :root{
+    --paper:#EDEEEA; --paper-raised:#F7F7F4; --ink:#1B2430; --ink-soft:#4A5361;
+    --rule:#C7C2B8; --teal:#2B5D63; --teal-deep:#1D4247; --amber:#B65C1F; --verified:#3F6C4C;
+    --mono:"IBM Plex Mono","SF Mono","Courier New",monospace;
+    --serif:"Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,"Public Sans","Segoe UI",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.55;}
+  a{color:var(--teal-deep);}
+  .wrap{max-width:940px; margin:0 auto; padding:0 28px;}
+
+  header.masthead{border-bottom:2px solid var(--ink); padding:22px 0 16px; background:var(--paper);}
+  .masthead-row{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;}
+  .brand{font-family:var(--mono); font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-soft);}
+  .brand strong{color:var(--ink);}
+  nav.top{font-family:var(--mono); font-size:12.5px; display:flex; gap:20px; flex-wrap:wrap;}
+  nav.top a{color:var(--ink-soft); text-decoration:none; letter-spacing:0.04em;}
+  nav.top a:hover{color:var(--teal-deep); text-decoration:underline;}
+  nav.top a.current{color:var(--ink); border-bottom:1.5px solid var(--amber); padding-bottom:2px;}
+
+  .pagehead{padding:44px 0 30px; border-bottom:1px solid var(--rule);}
+  .eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--amber); margin-bottom:12px;}
+  .eyebrow::before{content:"§ ";}
+  h1{font-family:var(--serif); font-weight:500; font-size:clamp(26px,4vw,38px); line-height:1.2; margin:0 0 16px; max-width:24ch;}
+  .dek{font-size:16.5px; color:var(--ink-soft); max-width:66ch; margin:0 0 20px;}
+
+  .howto{background:var(--paper-raised); border:1px solid var(--rule); padding:16px 20px; font-size:13.5px; color:var(--ink-soft); display:flex; gap:14px; align-items:flex-start;}
+  .howto .icon{font-family:var(--mono); color:var(--teal-deep); font-size:16px; flex-shrink:0;}
+
+  section.findings{padding:40px 0;}
+  section.findings + section.findings{border-top:1px solid var(--rule);}
+  .finding-num{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; color:var(--amber); margin-bottom:10px;}
+
+  .headline{border:1.5px solid var(--ink); background:var(--paper-raised); padding:26px 28px;}
+  .headline h2{font-family:var(--serif); font-weight:500; font-size:22px; margin:0 0 10px; line-height:1.3;}
+  .headline .stat{font-family:var(--serif); font-size:clamp(24px,3.3vw,32px); color:var(--amber); margin:6px 0 12px;}
+  .headline p{font-size:15px; color:var(--ink-soft); margin:0; max-width:64ch;}
+
+  details{border:1px solid var(--rule); border-top:none; background:var(--paper);}
+  details > summary{
+    list-style:none; cursor:pointer; padding:14px 28px; font-family:var(--mono); font-size:12.5px;
+    letter-spacing:0.04em; color:var(--teal-deep); display:flex; align-items:center; gap:10px;
+    -webkit-tap-highlight-color:transparent;
+  }
+  details > summary::-webkit-details-marker{display:none;}
+  details > summary::before{content:"+"; font-size:16px; width:16px; display:inline-block; color:var(--amber);}
+  details[open] > summary::before{content:"–";}
+  details > summary:hover{background:rgba(43,93,99,0.05);}
+  .layer2-body{padding:6px 28px 22px; font-size:14.5px;}
+  .layer2-body p{margin:0 0 14px; max-width:66ch;}
+  .layer2-body details{margin-top:14px; border:1px solid var(--rule); background:var(--paper-raised);}
+  .layer2-body details > summary{padding:11px 18px; font-size:11.5px; color:var(--ink-soft);}
+  .layer2-body details > summary::before{color:var(--teal);}
+  .layer3-body{padding:4px 18px 18px;}
+  .layer3-body p{font-size:13.5px;}
+
+  table.mini{width:100%; border-collapse:collapse; font-size:12.5px; margin:8px 0;}
+  table.mini th{text-align:left; font-family:var(--mono); font-size:10px; letter-spacing:0.04em; text-transform:uppercase; color:var(--ink-soft); border-bottom:1px solid var(--ink); padding:6px 8px 6px 0;}
+  table.mini td{padding:6px 8px 6px 0; border-bottom:1px solid var(--rule); font-family:var(--mono); vertical-align:top;}
+  table.mini td:first-child{font-family:var(--sans);}
+
+  .src-stamp{font-family:var(--mono); font-size:10.5px; color:var(--teal-deep); border:1px solid var(--teal); padding:2px 7px; display:inline-block; margin:4px 6px 4px 0; background:rgba(43,93,99,0.06);}
+  .quote{border-left:2px solid var(--amber); padding:6px 0 6px 16px; margin:12px 0; font-style:italic; color:var(--ink-soft); font-size:13.5px;}
+  .gap-flag{padding:14px 18px; background:rgba(182,92,31,0.07); border-left:3px solid var(--amber); font-size:13px; margin-top:12px;}
+  .gap-flag .label{font-family:var(--mono); font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase; color:var(--amber); margin-bottom:6px;}
+
+  .synthesis{margin-top:50px; padding:34px 32px; background:var(--ink); color:var(--paper);}
+  .synthesis .label{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#B8C4C6; margin-bottom:14px;}
+  .synthesis h2{font-family:var(--serif); font-weight:500; font-size:21px; color:#fff; margin:0 0 16px;}
+  .synthesis ol{padding-left:20px; margin:0 0 20px;}
+  .synthesis li{margin-bottom:10px; font-size:14px; color:#D8D9D3;}
+  .synthesis .caveat-final{font-size:13px; color:#B8C4C6; border-top:1px solid #3A4552; padding-top:16px; margin-top:16px;}
+  .synthesis a{color:#fff;}
+
+  section.tracker{padding:44px 0 10px;}
+  section.tracker h2{font-family:var(--serif); font-weight:500; font-size:22px; margin:0 0 14px;}
+
+  footer{padding:40px 0 60px; font-family:var(--mono); font-size:11.5px; color:var(--ink-soft);}
+  footer .rule{border:none; border-top:1px solid var(--rule); margin:0 0 20px;}
+  a:focus-visible, summary:focus-visible{outline:2px solid var(--amber); outline-offset:2px;}
+
+  .partnav{display:flex; flex-wrap:wrap; gap:8px 10px; margin:22px 0 0; font-family:var(--mono); font-size:12px;}
+  .partnav a{border:1px solid var(--rule); background:var(--paper-raised); padding:6px 11px; text-decoration:none; color:var(--teal-deep);}
+  .partnav a:hover{border-color:var(--teal);}
+  section.part{padding:38px 0 34px; border-top:1px solid var(--rule);}
+  section.part.first{border-top:none;}
+  .part-num{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; color:var(--amber); margin-bottom:8px; text-transform:uppercase;}
+  section.part > h2{font-family:var(--serif); font-weight:500; font-size:25px; margin:0 0 16px; line-height:1.25;}
+  section.part h3{font-family:var(--serif); font-weight:500; font-size:18.5px; margin:30px 0 10px; line-height:1.3;}
+  section.part p, section.part li{font-size:15.5px; max-width:68ch;}
+  section.part p{margin:0 0 14px;}
+  section.part ul, section.part ol{padding-left:22px; margin:0 0 14px;}
+  section.part li{margin-bottom:9px;}
+  .tw{overflow-x:auto; margin:10px 0 16px;}
+  .tw table.mini{min-width:460px;}
+  details.src{border:1px solid var(--rule); background:var(--paper-raised); margin-top:18px;}
+  details.src > summary{padding:12px 18px;}
+  details.src .layer3-body{padding:4px 18px 16px;}
+  .more{font-family:var(--mono); font-size:12.5px;}
+  .areas{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin:26px 0 8px;}
+  .area{border:1.5px solid var(--ink); background:var(--paper-raised); padding:18px 20px; text-decoration:none; color:var(--ink); display:block;}
+  .area:hover{border-color:var(--teal);}
+  .area .t{font-family:var(--serif); font-size:20px; margin-bottom:6px;}
+  .area .d{font-size:13.5px; color:var(--ink-soft);}
+  .area .go{font-family:var(--mono); font-size:11.5px; color:var(--teal-deep); margin-top:10px;}
+  .stub{border:1px solid var(--rule); background:var(--paper-raised); padding:16px 20px; margin:0 0 10px;}
+  .stub h3{font-family:var(--serif); font-weight:500; font-size:17.5px; margin:0 0 6px; line-height:1.3;}
+  .stub .stat{font-family:var(--serif); color:var(--amber); font-size:17px; margin:0 0 6px;}
+  .stub p{font-size:14px; color:var(--ink-soft); margin:0 0 8px; max-width:70ch;}
+  .areahead{font-family:var(--serif); font-weight:500; font-size:24px; margin:0 0 6px;}
+  .areahead a{text-decoration:none; border-bottom:1.5px solid var(--amber);}
+  section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap{padding-left:28px; padding-right:28px;}
+  @media (max-width:520px){section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap, .wrap{padding-left:18px; padding-right:18px;} .headline{padding:20px 18px;}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <div class="brand"><strong>SURREY POLICING RECORD</strong> — public evidence archive</div>
+    <nav class="top">
+      <a href="index.html">Home</a>
+      <a href="arrests.html">Arrests</a>
+      <a href="domestic-abuse.html">Domestic abuse</a>
+      <a href="video-evidence.html">Video evidence</a>
+      <a href="complaints.html">Complaints</a>
+      <a href="getting-answers.html">Getting answers</a>
+      <a href="foi.html">All findings</a>
+      <a href="about.html" class="current">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead wrap">
+  <div class="eyebrow">About</div>
+  <h1>Who writes this, and how it is sourced</h1>
+  <p class="dek">This site argues for one thing: that someone independent should check what Surrey Police says nobody currently checks. It is advocacy, built on the force's own figures and words, and it should be read that way.</p>
+</div>
+
+<section class="part wrap first">
+  <div class="part-num">Who</div>
+  <h2>The author</h2>
+  <p>The site is researched and written by Paul Wheeler, a member of the public, under the name Policing The Basics. It is not connected to Surrey Police, the Police and Crime Commissioner, any political party or any other organisation, and it receives no funding.</p>
+</section>
+
+<section class="part wrap">
+  <div class="part-num">Sources</div>
+  <h2>Where the figures come from</h2>
+  <ul>
+    <li><strong>Freedom of Information responses</strong> from Surrey Police, the Office of the Police and Crime Commissioner for Surrey, the IOPC and others. Each is cited by its reference number.</li>
+    <li><strong>Published official statistics</strong> from the Home Office, the Ministry of Justice and the Office for National Statistics.</li>
+    <li><strong>Court judgments</strong> and published inspection reports.</li>
+    <li><strong>Correspondence</strong> with public bodies, where a page says so.</li>
+  </ul>
+  <p>Where a source is public, it is linked where it is used. Some FOI responses were sent by email and are not published online. Those are held on file, cited by reference number, and anyone can ask the public body for the same response by quoting that number.</p>
+</section>
+
+<section class="part wrap">
+  <div class="part-num">Limits</div>
+  <h2>What the site does and does not claim</h2>
+  <p>Each page separates what the records show from what is still an open question, and ends its data section with a box headed “What this doesn't show”. Statistical patterns are presented as patterns that need explaining. Nothing here says that any particular arrest, complaint decision or deletion was wrong, or that any individual acted in bad faith.</p>
+  <p>The site has been read by outside reviewers, and wording has been tightened where they found a claim that ran ahead of its evidence.</p>
+</section>
+
+<section class="part wrap">
+  <div class="part-num">Corrections</div>
+  <h2>How to send a correction</h2>
+  <p>If a figure, quotation or statement of law on this site is wrong, please say so. Corrections can be raised publicly on the site's <a href="https://github.com/policing-the-basics/Policing_The_Basics/issues">issue tracker</a>, where the full history of every change to the site is also visible. Corrections are shown, not hidden.</p>
+  <p>Surrey Police, the Police and Crime Commissioner's office and any other body named here are welcome to respond, and a response will be published alongside the page it concerns.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <hr class="rule">
+    Last updated 2 Dec 2026. <a href="foi.html">All findings</a> · <a href="index.html">Home</a>
+  </div>
+</footer>
+
+</body>
+</html>
