@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getting answers from Surrey Police — FOI delays, "vexatious" refusals and refused subject access requests | Surrey Policing Record</title>
+<meta name="description" content="Surrey Police FOI refusals contradicted by later answers, requests answered seven to eight months late, a "vexatious" refusal, and a person refused their own data three times while a complaint was open.">
+<link rel="canonical" href="https://policing-the-basics.github.io/Policing_The_Basics/getting-answers.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Surrey Policing Record">
+<meta property="og:title" content="Getting answers from Surrey Police — FOI delays, "vexatious" refusals and refused subject access requests">
+<meta property="og:description" content="Surrey Police FOI refusals contradicted by later answers, requests answered seven to eight months late, a "vexatious" refusal, and a person refused their own data three times while a complaint was open.">
+<meta property="og:url" content="https://policing-the-basics.github.io/Policing_The_Basics/getting-answers.html">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --paper:#EDEEEA; --paper-raised:#F7F7F4; --ink:#1B2430; --ink-soft:#4A5361;
+    --rule:#C7C2B8; --teal:#2B5D63; --teal-deep:#1D4247; --amber:#B65C1F; --verified:#3F6C4C;
+    --mono:"IBM Plex Mono","SF Mono","Courier New",monospace;
+    --serif:"Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,"Public Sans","Segoe UI",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.55;}
+  a{color:var(--teal-deep);}
+  .wrap{max-width:940px; margin:0 auto; padding:0 28px;}
+
+  header.masthead{border-bottom:2px solid var(--ink); padding:22px 0 16px; background:var(--paper);}
+  .masthead-row{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;}
+  .brand{font-family:var(--mono); font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-soft);}
+  .brand strong{color:var(--ink);}
+  nav.top{font-family:var(--mono); font-size:12.5px; display:flex; gap:20px; flex-wrap:wrap;}
+  nav.top a{color:var(--ink-soft); text-decoration:none; letter-spacing:0.04em;}
+  nav.top a:hover{color:var(--teal-deep); text-decoration:underline;}
+  nav.top a.current{color:var(--ink); border-bottom:1.5px solid var(--amber); padding-bottom:2px;}
+
+  .pagehead{padding:44px 0 30px; border-bottom:1px solid var(--rule);}
+  .eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--amber); margin-bottom:12px;}
+  .eyebrow::before{content:"§ ";}
+  h1{font-family:var(--serif); font-weight:500; font-size:clamp(26px,4vw,38px); line-height:1.2; margin:0 0 16px; max-width:24ch;}
+  .dek{font-size:16.5px; color:var(--ink-soft); max-width:66ch; margin:0 0 20px;}
+
+  .howto{background:var(--paper-raised); border:1px solid var(--rule); padding:16px 20px; font-size:13.5px; color:var(--ink-soft); display:flex; gap:14px; align-items:flex-start;}
+  .howto .icon{font-family:var(--mono); color:var(--teal-deep); font-size:16px; flex-shrink:0;}
+
+  section.findings{padding:40px 0;}
+  section.findings + section.findings{border-top:1px solid var(--rule);}
+  .finding-num{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; color:var(--amber); margin-bottom:10px;}
+
+  .headline{border:1.5px solid var(--ink); background:var(--paper-raised); padding:26px 28px;}
+  .headline h2{font-family:var(--serif); font-weight:500; font-size:22px; margin:0 0 10px; line-height:1.3;}
+  .headline .stat{font-family:var(--serif); font-size:clamp(24px,3.3vw,32px); color:var(--amber); margin:6px 0 12px;}
+  .headline p{font-size:15px; color:var(--ink-soft); margin:0; max-width:64ch;}
+
+  details{border:1px solid var(--rule); border-top:none; background:var(--paper);}
+  details > summary{
+    list-style:none; cursor:pointer; padding:14px 28px; font-family:var(--mono); font-size:12.5px;
+    letter-spacing:0.04em; color:var(--teal-deep); display:flex; align-items:center; gap:10px;
+    -webkit-tap-highlight-color:transparent;
+  }
+  details > summary::-webkit-details-marker{display:none;}
+  details > summary::before{content:"+"; font-size:16px; width:16px; display:inline-block; color:var(--amber);}
+  details[open] > summary::before{content:"–";}
+  details > summary:hover{background:rgba(43,93,99,0.05);}
+  .layer2-body{padding:6px 28px 22px; font-size:14.5px;}
+  .layer2-body p{margin:0 0 14px; max-width:66ch;}
+  .layer2-body details{margin-top:14px; border:1px solid var(--rule); background:var(--paper-raised);}
+  .layer2-body details > summary{padding:11px 18px; font-size:11.5px; color:var(--ink-soft);}
+  .layer2-body details > summary::before{color:var(--teal);}
+  .layer3-body{padding:4px 18px 18px;}
+  .layer3-body p{font-size:13.5px;}
+
+  table.mini{width:100%; border-collapse:collapse; font-size:12.5px; margin:8px 0;}
+  table.mini th{text-align:left; font-family:var(--mono); font-size:10px; letter-spacing:0.04em; text-transform:uppercase; color:var(--ink-soft); border-bottom:1px solid var(--ink); padding:6px 8px 6px 0;}
+  table.mini td{padding:6px 8px 6px 0; border-bottom:1px solid var(--rule); font-family:var(--mono); vertical-align:top;}
+  table.mini td:first-child{font-family:var(--sans);}
+
+  .src-stamp{font-family:var(--mono); font-size:10.5px; color:var(--teal-deep); border:1px solid var(--teal); padding:2px 7px; display:inline-block; margin:4px 6px 4px 0; background:rgba(43,93,99,0.06);}
+  .quote{border-left:2px solid var(--amber); padding:6px 0 6px 16px; margin:12px 0; font-style:italic; color:var(--ink-soft); font-size:13.5px;}
+  .gap-flag{padding:14px 18px; background:rgba(182,92,31,0.07); border-left:3px solid var(--amber); font-size:13px; margin-top:12px;}
+  .gap-flag .label{font-family:var(--mono); font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase; color:var(--amber); margin-bottom:6px;}
+
+  .synthesis{margin-top:50px; padding:34px 32px; background:var(--ink); color:var(--paper);}
+  .synthesis .label{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#B8C4C6; margin-bottom:14px;}
+  .synthesis h2{font-family:var(--serif); font-weight:500; font-size:21px; color:#fff; margin:0 0 16px;}
+  .synthesis ol{padding-left:20px; margin:0 0 20px;}
+  .synthesis li{margin-bottom:10px; font-size:14px; color:#D8D9D3;}
+  .synthesis .caveat-final{font-size:13px; color:#B8C4C6; border-top:1px solid #3A4552; padding-top:16px; margin-top:16px;}
+  .synthesis a{color:#fff;}
+
+  section.tracker{padding:44px 0 10px;}
+  section.tracker h2{font-family:var(--serif); font-weight:500; font-size:22px; margin:0 0 14px;}
+
+  footer{padding:40px 0 60px; font-family:var(--mono); font-size:11.5px; color:var(--ink-soft);}
+  footer .rule{border:none; border-top:1px solid var(--rule); margin:0 0 20px;}
+  a:focus-visible, summary:focus-visible{outline:2px solid var(--amber); outline-offset:2px;}
+
+  .partnav{display:flex; flex-wrap:wrap; gap:8px 10px; margin:22px 0 0; font-family:var(--mono); font-size:12px;}
+  .partnav a{border:1px solid var(--rule); background:var(--paper-raised); padding:6px 11px; text-decoration:none; color:var(--teal-deep);}
+  .partnav a:hover{border-color:var(--teal);}
+  section.part{padding:38px 0 34px; border-top:1px solid var(--rule);}
+  section.part.first{border-top:none;}
+  .part-num{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; color:var(--amber); margin-bottom:8px; text-transform:uppercase;}
+  section.part > h2{font-family:var(--serif); font-weight:500; font-size:25px; margin:0 0 16px; line-height:1.25;}
+  section.part h3{font-family:var(--serif); font-weight:500; font-size:18.5px; margin:30px 0 10px; line-height:1.3;}
+  section.part p, section.part li{font-size:15.5px; max-width:68ch;}
+  section.part p{margin:0 0 14px;}
+  section.part ul, section.part ol{padding-left:22px; margin:0 0 14px;}
+  section.part li{margin-bottom:9px;}
+  .tw{overflow-x:auto; margin:10px 0 16px;}
+  .tw table.mini{min-width:460px;}
+  details.src{border:1px solid var(--rule); background:var(--paper-raised); margin-top:18px;}
+  details.src > summary{padding:12px 18px;}
+  details.src .layer3-body{padding:4px 18px 16px;}
+  .more{font-family:var(--mono); font-size:12.5px;}
+  .areas{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin:26px 0 8px;}
+  .area{border:1.5px solid var(--ink); background:var(--paper-raised); padding:18px 20px; text-decoration:none; color:var(--ink); display:block;}
+  .area:hover{border-color:var(--teal);}
+  .area .t{font-family:var(--serif); font-size:20px; margin-bottom:6px;}
+  .area .d{font-size:13.5px; color:var(--ink-soft);}
+  .area .go{font-family:var(--mono); font-size:11.5px; color:var(--teal-deep); margin-top:10px;}
+  .stub{border:1px solid var(--rule); background:var(--paper-raised); padding:16px 20px; margin:0 0 10px;}
+  .stub h3{font-family:var(--serif); font-weight:500; font-size:17.5px; margin:0 0 6px; line-height:1.3;}
+  .stub .stat{font-family:var(--serif); color:var(--amber); font-size:17px; margin:0 0 6px;}
+  .stub p{font-size:14px; color:var(--ink-soft); margin:0 0 8px; max-width:70ch;}
+  .areahead{font-family:var(--serif); font-weight:500; font-size:24px; margin:0 0 6px;}
+  .areahead a{text-decoration:none; border-bottom:1.5px solid var(--amber);}
+  section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap{padding-left:28px; padding-right:28px;}
+  @media (max-width:520px){section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap, .wrap{padding-left:18px; padding-right:18px;} .headline{padding:20px 18px;}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <div class="brand"><strong>SURREY POLICING RECORD</strong> — public evidence archive</div>
+    <nav class="top">
+      <a href="index.html">Home</a>
+      <a href="arrests.html">Arrests</a>
+      <a href="domestic-abuse.html">Domestic abuse</a>
+      <a href="video-evidence.html">Video evidence</a>
+      <a href="complaints.html">Complaints</a>
+      <a href="getting-answers.html" class="current">Getting answers</a>
+      <a href="foi.html">All findings</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead wrap">
+  <div class="eyebrow">Area 5 of 5 — Getting answers</div>
+  <h1>Getting answers: delayed, refused, contradicted</h1>
+  <p class="dek">Every other page on this site depends on Surrey Police answering questions. This page sets out the two legal rights to information, how requests have actually been handled, and what the regulator has done.</p>
+  <div class="partnav"><a href="#issue">1. The issue</a><a href="#law">2. The law</a><a href="#data">3. The data</a><a href="#cases">4. The cases</a><a href="#questions">5. The questions</a></div>
+</div>
+
+<section class="part wrap first" id="issue">
+  <div class="part-num">01 — The issue</div>
+  <div class="headline"><h2>Requests for information are delayed, refused or contradicted, including people’s requests for their own records.</h2><div class="stat">7–8 months late · “vexatious” · “a new request can be made”</div><p>Surrey Police has refused requests on grounds its own later answers contradicted, and answered others seven to eight months late. The Police and Crime Commissioner’s office labelled a request about its own training “vexatious”. And one person who asked for their own data was refused three times in thirteen months, each time for a different reason and each time in full.</p></div>
+</section>
+
+<section class="part wrap" id="law">
+  <div class="part-num">02 — The law</div>
+  <h2>Two rights: public information, and your own records</h2>
+  <p><strong>Freedom of Information Act 2000.</strong> Anyone can ask a public authority what it holds and be given it (section 1). The authority must answer within 20 working days (section 10). It can refuse if finding the information would cost too much (section 12, 18 hours' work for a police force) or if the request is vexatious (section 14), and it must give advice and assistance (section 16). A refusal can be taken to the Information Commissioner (section 50).</p>
+  <p><strong>Data Protection Act 2018.</strong> A person can ask the police for the personal data held about them (section 45), and must normally get it within one month. The police can hold some or all of it back only “to the extent that and for so long as” that is “a necessary and proportionate measure” for one of a short list of purposes (section 45(4)). Two of them are to avoid obstructing an official or legal inquiry, investigation or procedure, and to avoid prejudicing the investigation of crime. When they do hold data back, they must tell the person, give reasons unless that would itself cause the harm, explain the right to complain to the Commissioner and to apply to a court, and keep a record of why (section 45(5) to (7)).</p>
+  <p>The Information Commissioner's guidance on that power says a restriction needs a real, identified risk rather than an assumption, should cover as little as possible, with the rest released, and has to be weighed against the person's own rights.</p>
+  <span class="src-stamp"><a href="https://www.legislation.gov.uk/ukpga/2018/12/section/45">DATA PROTECTION ACT 2018, SECTION 45</a></span><span class="src-stamp"><a href="https://ico.org.uk/for-organisations/law-enforcement/the-right-of-access-part-3-of-the-dpa-2018/can-we-restrict-the-right-of-access-under-part-3/">ICO GUIDANCE ON RESTRICTING ACCESS</a></span><span class="src-stamp"><a href="https://www.legislation.gov.uk/ukpga/2000/36/contents">FREEDOM OF INFORMATION ACT 2000</a></span>
+</section>
+
+<section class="part wrap" id="data">
+  <div class="part-num">03 — The data</div>
+  <h2>What has happened to requests</h2>
+  <h3 id="contradicted">Refusals contradicted by later answers</h3>
+  <p>In March 2025 Surrey Police refused to say how many complaints it had suspended under Regulation 40 (the power to pause a complaint while a criminal case runs). It said Reg 40 cases were "not coded or tagged", that 12,114 records would need checking by hand, and that this would take over 1,000 hours. In April 2025, answering a new request, it listed every suspended case from January 2024 with dates, allegation types and IOPC involvement. It later produced a full table of 132 cases going back to 2021.</p>
+  <p>The same pattern appears elsewhere. Surrey Police said it holds no audit of whether officers refer high-risk domestic abuse cases to MARAC. Yet the MARAC intranet page it disclosed in the same response says "a recent audit revealed many cases are not being referred to MARAC". It refused to count how much body-worn video was deleted after complaints, saying complaint files would need reading by hand. In another response it confirmed that its deletion logs are searchable by date, incident reference, user and reason.</p>
+  <div class="tw"><table class="mini">
+            <thead><tr><th>What Surrey Police said</th><th>What it later disclosed</th></tr></thead>
+            <tbody>
+              <tr><td>Reg 40 cases "not coded or tagged"; 12,114 records; 1,000+ hours (001072/25, Mar 2025)</td><td>Case-by-case list of 48 suspensions (001418/25, Apr 2025); 132 cases since 2021 (003861/25)</td></tr>
+              <tr><td>No audits of MARAC referral compliance held (005027/25)</td><td>Its own intranet page, disclosed in the same response: "A recent audit revealed many cases are not being referred to MARAC"</td></tr>
+              <tr><td>Deletions after a complaint can't be counted without manual review of complaint records (005726/25)</td><td>BWV logs record deletions, overwrites and preservation, and are searchable by date, incident reference, user and reason (<a href="https://www.whatdotheyknow.com/request/digital_evidence_deletion_audit">006094/25</a>)</td></tr>
+            </tbody>
+          </table></div>
+  <h3 id="late">Late and unanswered requests</h3>
+  <p>The law requires an answer within 20 working days. Requests to Surrey Police made in February 2025 about custody CCTV, complaint evidence and arrest necessity were answered on 1 October 2025. The Information Commissioner has already taken formal action. In August 2024 it served Surrey Police with an enforcement notice under section 52 of the Act, after finding the force answered only 54% of requests on time in the first quarter of 2024/25, with the oldest overdue request more than two years old. The Commissioner said Surrey had shown "a lack of seriousness about their obligations" and had not provided any concrete plan to clear the backlog, and ordered it to answer every overdue request by February 2025 and publish an action plan. The delays above came after that notice.</p>
+  <div class="tw"><table class="mini">
+            <thead><tr><th>Request</th><th>Received</th><th>Answered</th></tr></thead>
+            <tbody>
+              <tr><td>000736/25 — custody CCTV and Baird report</td><td>11 Feb 2025</td><td>1 Oct 2025</td></tr>
+              <tr><td>000787/25 — BWV and CCTV storage after complaints</td><td>12 Feb 2025</td><td>1 Oct 2025</td></tr>
+              <tr><td>000788/25 — PACE Code G</td><td>12 Feb 2025</td><td>1 Oct 2025</td></tr>
+              <tr><td>"Prompt and effective investigation" (WhatDoTheyKnow)</td><td>23 Oct 2025</td><td>Never answered</td></tr>
+            </tbody>
+          </table></div>
+  <p>The October 2025 request was never answered. The Information Commissioner declined a complaint about it in December 2026 because the complaint was made too long after the deadline. A replacement request is due by 24 December 2026.</p>
+  <h3 id="vexatious">“Vexatious” and “unreasonable”</h3>
+  <p>The Police and Crime Commissioner's office says that, since September 2023, it has received about 31 complaints alleging systemic problems in Surrey Police. It referred them all to Surrey Police's own Professional Standards Department and upheld none itself (it says this isn't its role). About 11 were handled under its "unreasonable and unacceptable complainants" policy. One FOI request about its staff training and complaints was refused as vexatious, and is now with the Information Commissioner.</p>
+  <div class="gap-flag"><div class="label">What this doesn't show</div>The late answers and the vexatious refusal concern requests made for this project, so they are examples, not a rate. The 54% on-time figure is the Information Commissioner’s, for the first quarter of 2024/25.</div>
+  <details class="src"><summary>Sources and references</summary><div class="layer3-body">
+<span class="src-stamp">FOI 001072/25</span>
+<span class="src-stamp">FOI 001418/25</span>
+<span class="src-stamp">FOI 003861/25</span>
+<span class="src-stamp">FOI 005027/25</span>
+<span class="src-stamp">FOI 006094/25</span>
+<span class="src-stamp">OPCC FOI SU3878</span>
+<span class="src-stamp">OPCC SU4146 / ICO IC-457060-S6Z9</span>
+<span class="src-stamp"><a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/09/surrey-police-show-a-lack-of-seriousness-about-their-obligations/">ICO, SEPT 2024</a></span>
+<span class="src-stamp"><a href="https://ico.org.uk/action-weve-taken/foi-regulatory-action/2024/08/surrey-police/">ICO ENFORCEMENT NOTICE ENF0988360, 9 AUG 2024</a></span>
+</div></details>
+</section>
+
+<section class="part wrap" id="cases">
+  <div class="part-num">04 — The cases</div>
+  <h2>Regulator action, and one person's requests for their own data</h2>
+  <h3>The Information Commissioner's enforcement notice</h3>
+  <p>In August 2024 the Commissioner served Surrey Police with an enforcement notice (ENF0988360) for failing to answer FOI requests on time, and said the force had shown “a lack of seriousness about their obligations”. The delays set out above came after that notice.</p>
+  <h3>The “vexatious” refusal</h3>
+  <p>The refusal by the Police and Crime Commissioner's office (SU4146) has been with the Information Commissioner since January 2026 (IC-457060-S6Z9). A case officer began investigating it in December 2026.</p>
+  <h3 id="own-records">Three refusals of one person's own data</h3>
+  <p>Between January 2025 and January 2026, Surrey Police refused three requests by the same person for their own personal data about an incident and the complaint that followed. Each refusal used the same standard letter, said there was “no information that the Chief Officer is required to supply”, and gave a different reason.</p>
+  <div class="tw"><table class="mini">
+    <thead><tr><th>Date of letter</th><th>Reason given</th><th>When to ask again</th></tr></thead>
+    <tbody>
+      <tr><td>2 January 2025</td><td>Section 45(4)(b): “the incident requested is a live and on-going matter”</td><td>“Once the case has been finalised, including at court if relevant”</td></tr>
+      <tr><td>9 October 2025</td><td>Section 45(4)(a): “This restriction relates to the live Professional Standards Department complaint”</td><td>“Once the case has been finalised including any appeal period if necessary”</td></tr>
+      <tr><td>27 January 2026</td><td>Section 45(4)(a): “We are aware that there are legal matters involving Surrey police force solicitors in relation to the incident in question”</td><td>“once the legal matters have been concluded”</td></tr>
+    </tbody>
+  </table></div>
+  <p>So the person was told to wait first for a criminal investigation, then for their own complaint, then for a legal dispute with the force. In October 2025, ten months after the first refusal, the force did release some records about the incident under a separate request.</p>
+  <p>None of the three letters says what harm releasing the person's own data would cause, or whether any part of it could be released. None mentions the right to apply to a court. Asked in January 2025 how records of events the requester had personally witnessed could prejudice an investigation, the Information Access Team replied:</p>
+  <div class="quote">“This team is a disclosure unit only and we have nothing to do with police investigations.”</div>
+  <p>It then said it had “nothing further to add”. An internal review of the first refusal was upheld in one sentence. A review of the third was requested the same day but not logged until the requester chased it nearly six months later; the force said an internal review “is not a legal requirement”.</p>
+  <p>This matters because a complaint or a claim is exactly when a person needs their records, and because some of what they ask for does not last. Body-worn video is deleted after 30 days and custody CCTV after 31 unless someone saves it (see <a href="video-evidence.html">Video evidence</a>).</p>
+  <div class="gap-flag"><div class="label">What this doesn't show</div>These are one person’s requests, not a count, so they do not show how often this happens. The Act does allow the police to hold data back where that is necessary and proportionate, and a live criminal investigation can be a proper reason to withhold some material. We have not seen the reasons Surrey Police recorded internally, and the Information Commissioner has not ruled on these refusals.</div>
+  <span class="src-stamp">SUBJECT ACCESS REFUSAL LETTERS, JAN 2025, OCT 2025, JAN 2026 — HELD ON FILE</span><span class="src-stamp"><a href="https://ico.org.uk/action-weve-taken/foi-regulatory-action/2024/08/surrey-police/">ICO ENFORCEMENT NOTICE ENF0988360</a></span>
+</section>
+
+<section class="part wrap" id="questions">
+  <div class="part-num">05 — The questions</div>
+  <h2>What we still don't know</h2>
+  <ol>
+    <li><strong>How many people's requests for their own data does Surrey Police refuse in full each year,</strong> and how many of those while a complaint or a claim against the force is open?</li>
+    <li><strong>Is it Surrey Police's policy to refuse a person's own data whenever a Professional Standards complaint is live?</strong> The October 2025 letter reads that way.</li>
+    <li><strong>Does it record, each time, why holding the data back was necessary and proportionate,</strong> as section 45 requires?</li>
+    <li><strong>Did Surrey Police comply with the 2024 enforcement notice?</strong> We have asked the Information Commissioner.</li>
+    <li><strong>Will the Information Commissioner uphold the “vexatious” refusal?</strong></li>
+  </ol>
+  <p>Further FOI requests are outstanding.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <hr class="rule">
+    Figures and quotations are taken from the bodies' own FOI responses, published documents and court judgments, identified by reference. Responses not published on WhatDoTheyKnow are held on file. Corrections are welcome and will be shown, not hidden. Last updated 2 Dec 2026. <a href="foi.html">All findings</a> · <a href="index.html">Home</a>
+  </div>
+</footer>
+
+</body>
+</html>
