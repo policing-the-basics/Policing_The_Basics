@@ -129,6 +129,11 @@
   .stub p{font-size:14px; color:var(--ink-soft); margin:0 0 8px; max-width:70ch;}
   .areahead{font-family:var(--serif); font-weight:500; font-size:24px; margin:0 0 6px;}
   .areahead a{text-decoration:none; border-bottom:1.5px solid var(--amber);}
+  .tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:26px 0 6px;}
+  .tile{display:block; text-decoration:none; color:var(--ink); border:1.5px solid var(--ink); background:var(--paper-raised); padding:16px 16px 14px;}
+  .tile:hover{border-color:var(--teal);}
+  .tile .n{font-family:var(--serif); font-size:40px; line-height:1; color:var(--amber); margin-bottom:8px;}
+  .tile .c{font-size:13.5px; line-height:1.35; color:var(--ink-soft);}
   section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap{padding-left:28px; padding-right:28px;}
   @media (max-width:520px){section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap, .wrap{padding-left:18px; padding-right:18px;} .headline{padding:20px 18px;}}
 </style>
@@ -153,13 +158,15 @@
 
 <div class="pagehead wrap">
   <div class="eyebrow">Area 1 of 5 — Arrests</div>
-  <h1>Arrests: is anyone checking they were necessary?</h1>
-  <p class="dek">An arrest is only lawful if it was necessary, and the officer has to record why. This page sets out what the law requires, what Surrey Police's own figures show, what the courts have said, and what nobody has yet answered.</p>
+  <h1>95% of Surrey arrests give the same reason. Nobody audits it.</h1>
+  <p class="dek">An arrest is only lawful if it was necessary, and the officer has to record why. Surrey Police records one stock phrase for almost every arrest, and has never checked whether real reasons sit behind it.</p>
+  <div class="tiles"><a class="tile" href="#how-often"><div class="n">95%</div><div class="c">of Surrey arrests cite “prompt and effective investigation”</div></a><a class="tile" href="#who-checks"><div class="n">0</div><div class="c">audits of whether officers recorded real reasons</div></a><a class="tile" href="#who-checks"><div class="n">6</div><div class="c">bodies could check. None does routinely</div></a><a class="tile" href="#cases"><div class="n">2</div><div class="c">High Court rulings against Surrey on this point</div></a><a class="tile" href="#women"><div class="n">+68%</div><div class="c">arrests of women in three years</div></a></div>
   <div class="partnav"><a href="#issue">1. The issue</a><a href="#law">2. The law</a><a href="#data">3. The data</a><a href="#cases">4. The cases</a><a href="#questions">5. The questions</a><a href="#change">6. What should change</a></div>
 </div>
 
 <section class="part wrap first" id="issue">
   <div class="part-num">01 — The issue</div>
+  <p style="font-size:17px; max-width:66ch; margin:0 0 22px;">Being arrested can be a deeply distressing experience, especially for someone who has never had dealings with the police before. So it matters that a person understands why they were arrested, and why they could not simply have been asked to attend a voluntary interview. The police have a duty to explain that to them, and to write the reasons down on the custody record.</p>
   <div class="headline"><h2>Surrey Police has never checked whether 14,000 arrests a year were properly justified.</h2><div class="stat">14,307 arrests cite "prompt and effective investigation"</div><p>The High Court has twice found Surrey arrests unlawful where “prompt and effective investigation” was relied on without real, case-specific reasons. Surrey cites that reason in about 1,200 arrests a month, 95% of all its arrests, only “expects” officers to add specific reasons, and has never audited whether they do. No outside body checks either.</p></div>
   <p style="margin-top:18px;" class="more"><a href="if-you-are-arrested.html">Arrested and think it was unlawful? What to do, and the time limits →</a></p>
   <p>Two other things have changed over the same years. Surrey's arrests of women are up 68% in three years, twice as fast as men's. And the number of false imprisonment claims the force settles each year has risen from 3 to 12.</p>
@@ -180,20 +187,8 @@
   <div class="part-num">03 — The data</div>
   <h2>What Surrey's own figures show</h2>
   <h3 id="how-often">How often the reason is used</h3>
-  <p>In the twelve months to June 2025, Surrey Police recorded 14,307 arrests citing “prompt and effective investigation”. A fresh count in December 2026 put it at 14,309 out of 15,006 arrests authorised in the same period. That is 95% of all arrests.</p>
-  <div class="tw"><table class="mini">
-            <thead><tr><th>Month</th><th>Arrests citing it</th><th>Month</th><th>Arrests citing it</th></tr></thead>
-            <tbody>
-              <tr><td>Jul 2024</td><td>1,164</td><td>Jan 2025</td><td>1,182</td></tr>
-              <tr><td>Aug 2024</td><td>1,185</td><td>Feb 2025</td><td>1,149</td></tr>
-              <tr><td>Sep 2024</td><td>1,054</td><td>Mar 2025</td><td>1,155</td></tr>
-              <tr><td>Oct 2024</td><td>1,190</td><td>Apr 2025</td><td>1,163</td></tr>
-              <tr><td>Nov 2024</td><td>1,121</td><td>May 2025</td><td>1,328</td></tr>
-              <tr><td>Dec 2024</td><td>1,325</td><td>Jun 2025</td><td>1,291</td></tr>
-            </tbody>
-          </table></div>
-  <p>Against that background, Surrey Police says only that custody officers are "expected" to make sure this reason is backed by the specific part of Code G that applies. It says no internal reviews or reports have been carried out on its use. We don't yet know how many of the 14,307 arrests had nothing more than the stock phrase recorded. A request asking exactly that, sent in October 2025, was never answered. A fresh request was answered in December 2026 (see below). In our view, given the case law, specific reasons should be <em>required</em>, not merely expected, and their use should be audited.</p>
-  <p><strong>What Surrey said when asked directly.</strong> In December 2026 we asked how many of those arrests had “prompt and effective investigation” as the only reason recorded. Surrey Police refused, saying it would have to read more than 10,000 custody records by hand, at an estimated 166 hours. In the same answer it confirmed that the necessity reasons are held as structured fields. It also said it holds no audit, dip-sample, internal review or lessons-learned report on the use of this reason since July 2022, a period that includes the High Court's ruling against it in 2025 (FOI 006432/26).</p>
+  <p>In the twelve months to June 2025 Surrey Police authorised 15,006 arrests. 14,309 of them, 95%, cited “prompt and effective investigation” as the reason arrest was necessary. Asked in December 2026 how many had that as the only reason recorded, the force refused on cost grounds. It also said it holds no audit, dip-sample or review of how the reason is used (FOI 006432/26).</p>
+  <p class="more"><a href="arrests-numbers.html">The month-by-month figures and Surrey's full answer →</a></p>
   <h3 id="how-recorded">How the reason is recorded</h3>
   <p>This is the “Arrest necessity” entry from a Surrey Police custody record, with nothing else on the page shown.</p>
   <img src="custody-record-arrest-necessity-field.jpg" alt="Extract from a Surrey Police custody record. Heading: Arrest necessity. Then: PICK FULL WORDING FROM LIST. Then: The Officer has advised me that the reason for the arrest is: Allow the prompt and effective investigation." style="max-width:100%; border:1px solid var(--rule); margin:4px 0 14px;">
@@ -203,93 +198,24 @@
   <p>So the one thing the software insists on is a choice from the list. The force's own example of a completed entry contains list wording and nothing about the case.</p>
   <p>That matters because it makes the stock phrase the easiest thing to record. If the software lets an officer choose a phrase from a list and move on, the missing reasoning is built into the system, not just a lapse by one officer.</p>
   <h3 id="who-checks">Who checks</h3>
-  <p><strong>Nobody else is checking either.</strong> In October 2025 we sent the Office of the Police and Crime Commissioner for Surrey the "expected" answer and both judgments. Its Head of Complaints replied that "there is currently no evidence before the PCC to suggest systemic misuse of arrest powers by Surrey Police", said Code G concerns should go to Surrey's own Professional Standards Department or the IOPC, and said the office would not correspond further. We then asked the Independent Office for Police Conduct (IOPC) under FOI what it uses to judge this. The only guidance it sent was about suspending complaints; none of it covered Code G. It holds no training or written criteria on when "prompt and effective investigation" is backed by case-specific facts, and no audits or reviews of whether forces rely on boilerplate wording.</p>
-  <p><strong>The inspectors saw it too.</strong> In October 2021, four years after TL, HM Inspectorate of Constabulary (HMICFRS) and HM Inspectorate of Prisons made an unannounced inspection of Surrey's custody suites. They found that arresting officers sometimes "don't explain the need to detain (PACE code G, the necessity test) in enough detail", and that custody officers "don't always ask further questions" before authorising detention. None of the report's recommendations or areas for improvement dealt with it.</p>
-  <p><strong>The local scrutiny doesn't cover it.</strong> In March 2022, responding to that inspection, the Police and Crime Commissioner wrote that her office "is also involved in the Custody Scrutiny Panel which reviews custody records". The panel's own minutes show that in September 2023 it decided not to scrutinise custody records and to leave that to the Independent Custody Visitors. In November 2026 we asked the Independent Custody Visiting Association whether visitors check the arrest necessity entry. Its answer: "the necessity for arrest falls outside of the remit of independent custody visitors." Their legal role covers detainees' rights and welfare once detained, not the decision to arrest. So the panel passed custody records to a group that does not look at why someone was arrested.</p>
-  <h3 id="inspectorate">What the inspectorate has found, here and elsewhere</h3>
-  <p>The inspectorate (HMICFRS) told us in December 2026 that its custody inspections cover “both the reasons and necessity for arrest and detention”, and that this is “an established part of our custody inspection methodology”. It declined to sample Surrey's “prompt and effective investigation” arrests at its next visit, and said it will not change its methodology for the next two years.</p>
-  <p>Its published reports show what that looks like in practice. Each inspection reviews about 100 custody records from the week before the visit.</p>
-  <div class="tw"><table class="mini">
-    <thead><tr><th>Force and report</th><th>What inspectors found on arrest necessity</th><th>Formal action</th></tr></thead>
-    <tbody>
-      <tr><td><a href="https://hmicfrs.justiceinspectorates.gov.uk/publication-html/report-on-an-inspection-visit-to-police-custody-suites-in-greater-manchester-2022">Greater Manchester</a> (2023)</td><td>“The necessity for arrest as required by PACE Code G isn't always met.” Officers often gave necessity as a “prompt and effective” investigation, without detail.</td><td>Yes. Part of a cause of concern, with a recommendation to comply with the legislation.</td></tr>
-      <tr><td><a href="https://hmicfrs.justiceinspectorates.gov.uk/?p=143411">Thames Valley</a></td><td>Grounds for detention not always explained and recorded with the detainee present.</td><td>Yes. An area for improvement and part of a recommendation.</td></tr>
-      <tr><td>Surrey (2022)</td><td>“The necessity for arrest (code G) could be better explained in some cases.”</td><td>None.</td></tr>
-      <tr><td><a href="https://hmicfrs.justiceinspectorates.gov.uk/?p=139607">Avon and Somerset</a> (2024)</td><td>Officers “don't always explain the necessity for the arrest in as much detail as is required”, and custody officers don't probe it.</td><td>None.</td></tr>
-      <tr><td><a href="https://hmicfrs.justiceinspectorates.gov.uk/k/publications/inspection-of-custody-suites-in-west-yorkshire-2024">West Yorkshire</a> (2024)</td><td>Officers don't always explain necessity in enough detail. Voluntary interviews fell while arrests rose, and the force doesn't know whether arrest is always necessary.</td><td>None on necessity.</td></tr>
-      <tr><td><a href="https://hmicfrs.justiceinspectorates.gov.uk/publication-html/inspection-of-custody-suites-in-hampshire-and-isle-of-wight-2024">Hampshire and Isle of Wight</a> (2024)</td><td>Praised. Custody officers “make separate entries on the custody record which clearly document the rationale behind the necessity to detain”.</td><td>Not needed.</td></tr>
-    </tbody>
-  </table></div>
-  <p>Three things follow. The inspectorate does treat a bare stock phrase as falling short: in Greater Manchester that was part of a formal cause of concern. It knows what a good record looks like: in Hampshire, the force next door, it found a separate entry setting out the reasoning. And it is inconsistent about acting: Surrey, Avon and Somerset and West Yorkshire got a sentence in the report and nothing more.</p>
-  <p>Two of these reports also criticise custody software that fills records with standard text. The Hampshire report names Niche, the system Surrey uses.</p>
-  <p><strong>Academic research found the same pattern elsewhere.</strong> A four-year observational study of frontline officers in two northern English forces, published in the Journal of Law and Society in 2018, found that "officers are often confused about the necessity criteria" and that necessity is usually a minor consideration next to practical and policy pressures. The authors, Geoff Pearson, Mike Rowe and Liz Turner, concluded that unlawful arrests continue to be made regularly as a result. The study predates Surrey's figures and did not cover Surrey, but it describes the practice the two High Court judgments found here.</p>
-  <p>We sent the Surrey figures to one of the authors, Professor Geoff Pearson of the University of Manchester Law School. He replied in December 2026:</p>
-  <div class="quote">“I’m not at all surprised to see what you have uncovered. You[r] data reflects our findings from two different forces … Many arresting officers we observed did not see the difference between arrest reasons (eg Prompt and Effective) and arrest necessity (eg why do you need to arrest in order to achieve the prompt and effective investigation), and were rarely challenged on this by custody sergeants. I’m surprised there aren’t more challenges on arrest legality.” — Professor Geoff Pearson, quoted with permission</div>
-  <p>He added that theirs was a qualitative observational study and did not analyse overall reported data. The findings are set out in Pearson and Rowe, <a href="https://www.bloomsburycollections.com/book/police-street-powers-and-criminal-justice-regulation-and-discretion-in-a-time-of-change/"><em>Police Street Powers and Criminal Justice</em></a> (Hart, 2020).</p>
-  <p>His co-author Dr Mike Rowe of the University of Liverpool told us the problem “persists”, and described “prompt and effective investigation” as “an empty formula that can be used to justify any arrest” (quoted with permission).</p>
+  <p>Six bodies could check whether officers record real reasons. None does so routinely.</p>
+  <ol>
+    <li><strong>Surrey Police</strong> “expects” officers to add specific reasons, and holds no audit of whether they do.</li>
+    <li><strong>The Police and Crime Commissioner</strong> has “no evidence” of a problem, and pointed to a Custody Scrutiny Panel “which reviews custody records”.</li>
+    <li><strong>The Custody Scrutiny Panel</strong> decided in September 2023 not to scrutinise custody records.</li>
+    <li><strong>The custody visitors' national association</strong> says arrest necessity “falls outside of the remit of independent custody visitors”.</li>
+    <li><strong>The police watchdog (IOPC)</strong> holds no criteria for judging it and no audits of it.</li>
+    <li id="inspectorate"><strong>The inspectorate (HMICFRS)</strong> says arrest necessity is part of its inspections, which sample about 100 records every few years. In Greater Manchester it treated a bare “prompt and effective” as part of a formal cause of concern. In Surrey it saw the same weakness in 2021 and made no recommendation.</li>
+  </ol>
+  <p>Two academics who studied arrest decisions have commented on the Surrey figures. Professor Geoff Pearson says they reflect what his research found in two other forces. Dr Mike Rowe calls “prompt and effective investigation” “an empty formula that can be used to justify any arrest”.</p>
+  <p class="more"><a href="arrests-oversight.html">What each body said, the inspectorate's findings in six forces, and the research →</a></p>
   <h3 id="women">Arrests of women</h3>
   <p>Between 2021/22 and 2024/25, Surrey Police's arrests of women rose by 68%, against 34% for men and 26% for women nationally. No neighbouring force comes close. Women now make up 18.4% of Surrey's arrests, the highest share of the six forces compared here.</p>
-  <p>The figures come from the Home Office's official arrest statistics, which every force in England and Wales submits each year. They count arrests for notifiable offences, broken down by force, sex, age and offence group.</p>
-  <p>The rise is concentrated in two areas. Arrests of women for violence against the person, the category that includes domestic abuse, rose from 850 to 1,379. Arrests of women for theft almost tripled, from 109 to 304. Over the same years the number of women Surrey prosecuted for indictable and either-way offences also rose, from 250 in 2021 to 452 in 2024 (Ministry of Justice court data).</p>
-  <p>Surrey Police has not explained the rise. Alongside it, strip searches of women and girls in Surrey custody nearly doubled between 2022 and 2024 (see “What it costs” below).</p>
-  <div class="tw"><table class="mini">
-            <thead><tr><th>Force</th><th>Women 2021/22</th><th>Women 2024/25</th><th>Change, women</th><th>Change, men</th><th>Women's share 2024/25</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Surrey</strong></td><td>1,316</td><td>2,208</td><td><strong>+68%</strong></td><td>+34%</td><td><strong>18.4%</strong></td></tr>
-              <tr><td>Thames Valley</td><td>4,516</td><td>6,050</td><td>+34%</td><td>+26%</td><td>14.5%</td></tr>
-              <tr><td>Hampshire</td><td>3,163</td><td>3,537</td><td>+12%</td><td>+12%</td><td>16.2%</td></tr>
-              <tr><td>Kent</td><td>3,427</td><td>3,649</td><td>+6%</td><td>+8%</td><td>16.6%</td></tr>
-              <tr><td>Sussex</td><td>3,692</td><td>3,322</td><td>−10%</td><td>−7%</td><td>18.0%</td></tr>
-              <tr><td>England &amp; Wales</td><td>95,670</td><td>120,578</td><td>+26%</td><td>+15%</td><td>16.1%</td></tr>
-            </tbody>
-          </table></div>
-  <div class="tw"><table class="mini">
-            <thead><tr><th>Surrey, women arrested</th><th>2019/20</th><th>2020/21</th><th>2021/22</th><th>2022/23</th><th>2023/24</th><th>2024/25</th></tr></thead>
-            <tbody>
-              <tr><td>All offences</td><td>1,380</td><td>1,333</td><td>1,316</td><td>1,466</td><td>2,003</td><td>2,208</td></tr>
-              <tr><td>Share of all arrests</td><td>15.0%</td><td>14.8%</td><td>15.2%</td><td>16.1%</td><td>17.9%</td><td>18.4%</td></tr>
-            </tbody>
-          </table></div>
-  <p class="more">More detail: <a href="vatp.html">arrests and charges by sex, compared with neighbouring forces →</a></p>
-  <h3 id="timeline">The timeline</h3>
-  <p>Putting the dates side by side:</p>
-  <div class="tw"><table class="mini">
-    <thead><tr><th>When</th><th>What happened</th><th>Source</th></tr></thead>
-    <tbody>
-      <tr><td>2019/20 to 2022/23</td><td>Arrests of women in Surrey are broadly flat: 1,380, 1,333, 1,316, 1,466.</td><td>Home Office arrest statistics</td></tr>
-      <tr><td>April 2023</td><td>A new Chief Constable takes up post.</td><td><a href="https://www.surrey-pcc.gov.uk/performance/annual-report-2023-24/">PCC annual report 2023/24</a></td></tr>
-      <tr><td>September 2023</td><td>He launches “Our Plan”, his direction for the force.</td><td><a href="https://www.surrey.police.uk/police-forces/surrey-police/areas/au/about-us/priorities-and-direction/">Surrey Police</a></td></tr>
-      <tr><td>September 2023</td><td>The Custody Scrutiny Panel decides not to scrutinise custody records.</td><td>Panel minutes, released under FOI</td></tr>
-      <tr><td>2023/24</td><td>Arrests of women rise to 2,003, up 37% in one year.</td><td>Home Office arrest statistics</td></tr>
-      <tr><td>2024/25</td><td>Arrests of women reach 2,208. The Commissioner credits the plan with “2,500 more arrests” across all crime types.</td><td>Home Office; PCC statement</td></tr>
-      <tr><td>July 2024 to June 2025</td><td>95% of all Surrey arrests cite “prompt and effective investigation”.</td><td>FOI 006432/26</td></tr>
-      <tr><td>July 2022 to December 2026</td><td>Surrey Police holds no audit, dip-sample or review of how that reason is used.</td><td>FOI 006432/26</td></tr>
-    </tbody>
-  </table></div>
-  <p>The rise begins in the first year of the plan, and the one local panel that might have looked at custody records stepped back in the month the plan launched. These are dates, not proof that one caused the other. Two things would show whether they are linked: whether officers were given arrest targets, which we have asked Surrey Police, and whether the share of arrests citing “prompt and effective investigation” was lower before 2023, which nobody has yet counted.</p>
+  <p id="timeline">The rise began in 2023/24, the first full year after a new Chief Constable launched his plan for the force, and the same year the Custody Scrutiny Panel stopped looking at custody records.</p>
+  <p class="more"><a href="arrests-numbers.html#women">The figures by force and by year, and the timeline →</a></p>
   <h3 id="cost">What it costs</h3>
   <p>Surrey Police's civil claim payouts nearly quadrupled between 2021/22 and 2023/24. False imprisonment claims settled rose from 3 to 12 a year. Strip searches of women and girls nearly doubled between 2022 and 2024, with no policy change after the Baird report.</p>
-  <p>Payouts are an imperfect measure. A single large claim can move the total, and settlements aren't admissions of liability. But the rise in false imprisonment and unlawful arrest claims fits the other concerns on this page.</p>
-  <div class="tw"><table class="mini">
-            <thead><tr><th>Financial year</th><th>Total paid</th><th>Claims</th><th>False imprisonment claims</th><th>Unlawful arrest claims</th></tr></thead>
-            <tbody>
-              <tr><td>2020/21</td><td>£180,574</td><td>76</td><td>3</td><td>5</td></tr>
-              <tr><td>2021/22</td><td>£110,281</td><td>60</td><td>6</td><td>4</td></tr>
-              <tr><td>2022/23</td><td>£276,449</td><td>63</td><td>8</td><td>3</td></tr>
-              <tr><td>2023/24</td><td>£407,687</td><td>83</td><td>12</td><td>4</td></tr>
-            </tbody>
-          </table></div>
-  <p>Calendar 2025 to date: 5 unlawful arrest and false imprisonment claims, £130,797; 13 false imprisonment and assault claims, £51,250.</p>
-  <p>After Dame Vera Baird KC's 2024 report on the treatment of women in Greater Manchester Police custody, Surrey Police held two meetings and circulated recommendations "where operationally practicable". It says there was no change to policy, no new or amended training, and no external audit.</p>
-  <div class="tw"><table class="mini">
-            <thead><tr><th>Year</th><th>Strip searches of women and girls</th></tr></thead>
-            <tbody>
-              <tr><td>2022</td><td>59</td></tr>
-              <tr><td>2023</td><td>91</td></tr>
-              <tr><td>2024</td><td>112</td></tr>
-              <tr><td>2025 (part year)</td><td>53</td></tr>
-            </tbody>
-          </table></div>
+  <p class="more"><a href="arrests-numbers.html#cost">Payouts and strip searches, year by year →</a></p>
   <div class="gap-flag"><div class="label">What this doesn't show</div>Citing “prompt and effective investigation” is lawful where real reasons support it, so 14,307 is the number of arrests that could be affected, not a count of unlawful arrests. The two court cases concern individual arrests; neither court made findings about Surrey’s practice as a whole. The rise in arrests of women is a pattern that needs explaining, not proof that any arrest was wrong. Settlements are not admissions of liability, and one large claim can move a year’s total. The 2021 inspection also found that Surrey uses voluntary interviews well, diverting over a quarter of potential detainees away from custody. The PCC’s and the custody visiting association’s statements came in replies to correspondence, not FOI answers. The inspectorate table covers five reports from other forces, not all of them, and the Greater Manchester cause of concern was wider than arrest necessity alone. The custody record extract is one record: it shows the system accepted a list entry with no further reasons, not how often that happens.</div>
   <details class="src"><summary>Sources and references</summary><div class="layer3-body">
 <div class="quote">"It is expected that where 'prompt and effective investigation' is used this is supplemented with further information justifying which part of Code G 2.9(e)(i-v) applies." — Surrey Police, FOI 788/25</div>
@@ -330,22 +256,10 @@
   <p>Two High Court cases against Surrey Police show what happens when that doesn't happen. In <strong>TL (2017)</strong>, a man who had arranged to attend a voluntary interview was arrested outside Guildford police station. The court found the officer had decided to arrest him weeks earlier, "regardless of the merits", and that bail conditions were imposed "on general policy grounds rather than the particular circumstances". The arrest, bail conditions and search were declared unlawful. In <strong>ALK (2025)</strong>, two parents were each held for over seven hours. The officer's reason, recorded on body-worn video, was "You know how it goes, prompt and effective". The court found both arrests unlawful: police had given no real thought to a voluntary interview, and "merely referring to the need to protect children and to protect the integrity of the investigation was not and is not enough".</p>
   <div class="quote">“Merely referring to the need to protect children and to protect the integrity of the investigation was not and is not enough.” — Bourne J, ALK &amp; Anor v Chief Constable of Surrey Police [2025] EWHC 1964 (KB), para 83</div>
   <span class="src-stamp"><a href="https://www.bailii.org/ew/cases/EWHC/Admin/2017/129.html">TL v SURREY POLICE [2017] EWHC 129 (ADMIN)</a></span><span class="src-stamp"><a href="https://www.bailii.org/ew/cases/EWHC/KB/2025/1964.html">ALK v SURREY POLICE [2025] EWHC 1964 (KB)</a></span>
-  <h3>What other forces' custody records show</h3>
-  <p>We searched every published judgment that uses the phrase "prompt and effective investigation". Five police cases outside Surrey both describe what the custody record gave as the reason for arrest and rule on whether the arrest was necessary. In the three where the record held only the stock phrase, the police lost. In the two where a case-specific reason was written down at the time, the police won.</p>
-  <div class="tw"><table class="mini">
-        <thead><tr><th>Case</th><th>What the custody record said</th><th>Result</th></tr></thead>
-        <tbody>
-          <tr><td>Richardson v West Midlands Police [2011] EWHC 773 (QB)</td><td>Stock phrase. The custody sergeant added a note that a voluntary attender who tried to leave would have to be arrested anyway.</td><td>Arrest unlawful; £1,000 damages. The court held a custody officer's reasons cannot rescue the arrest.</td></tr>
-          <tr><td>Commissioner of Police of the Metropolis v MR [2019] EWHC 888 (QB)</td><td>Stock phrase. The officer's stated reason was "so that you can be interviewed on tape".</td><td>Arrest unlawful; £2,750 damages; police appeal dismissed.</td></tr>
-          <tr><td>Taak v Nottinghamshire Police [2022] EWHC 1280 (QB)</td><td>Stock phrase. No record of the officers' own reasons for arrest existed.</td><td>Appeal allowed: arrest of a 14-year-old at home at 5.30am was not necessary.</td></tr>
-          <tr><td>DE v West Midlands Police [2023] EWHC 146 (KB)</td><td>Stock phrase, followed by free text that the officer was looking to impose bail conditions.</td><td>Arrest lawful. The court treated the entry as support for the officer's account.</td></tr>
-          <tr><td>AB v North Wales Police [2026] EWCC 11</td><td>Two listed reasons, plus a note that a voluntary interview was considered and rejected because bail conditions were required.</td><td>Arrest lawful.</td></tr>
-        </tbody>
-      </table></div>
-  <p>In the three cases the police lost, a voluntary interview was available and had not been properly weighed, which is the same failing the High Court found in both Surrey cases.</p>
-  <p>None of the five judgments ruled on the wording of the custody record itself; each decided whether the arrest was necessary on its facts. They are a small sample of the cases that reached court.</p>
-  <h3>The national inquiry</h3>
-  <p>The same issue has been raised nationally. Dame Vera Baird KC's 2024 inquiry into arrests and custody at Greater Manchester Police relied on the TL judgment and concluded: "Accepting a formulaic reason for arrest is not enough."</p>
+  <h3>Five judgments from other forces</h3>
+  <p>We found five judgments from other forces that describe the custody record and rule on whether the arrest was necessary. Where the record held only a stock phrase, the force lost all three. Where it held a written reason, the force won both. None of the five ruled on the wording of the record itself.</p>
+  <p>A national inquiry led by Dame Vera Baird KC reached the same view in 2024: “Accepting a formulaic reason for arrest is not enough.”</p>
+  <p class="more"><a href="arrests-cases.html">The five judgments, case by case, and the Baird inquiry →</a></p>
 </section>
 
 <section class="part wrap" id="questions">

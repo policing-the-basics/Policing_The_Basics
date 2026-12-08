@@ -129,6 +129,11 @@
   .stub p{font-size:14px; color:var(--ink-soft); margin:0 0 8px; max-width:70ch;}
   .areahead{font-family:var(--serif); font-weight:500; font-size:24px; margin:0 0 6px;}
   .areahead a{text-decoration:none; border-bottom:1.5px solid var(--amber);}
+  .tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:26px 0 6px;}
+  .tile{display:block; text-decoration:none; color:var(--ink); border:1.5px solid var(--ink); background:var(--paper-raised); padding:16px 16px 14px;}
+  .tile:hover{border-color:var(--teal);}
+  .tile .n{font-family:var(--serif); font-size:40px; line-height:1; color:var(--amber); margin-bottom:8px;}
+  .tile .c{font-size:13.5px; line-height:1.35; color:var(--ink-soft);}
   section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap{padding-left:28px; padding-right:28px;}
   @media (max-width:520px){section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap, .wrap{padding-left:18px; padding-right:18px;} .headline{padding:20px 18px;}}
 </style>
@@ -155,6 +160,7 @@
   <div class="eyebrow">Area 3 of 5 — Video evidence</div>
   <h1>Video evidence: erased before anyone looks</h1>
   <p class="dek">Body-worn video and custody CCTV are often the only independent record of an arrest or a night in a cell. This page sets out how long Surrey Police keeps them, and what happens when someone complains.</p>
+  
   <div class="partnav"><a href="#issue">1. The issue</a><a href="#law">2. The law</a><a href="#data">3. The data</a><a href="#cases">4. The cases</a><a href="#questions">5. The questions</a><a href="#change">6. What should change</a></div>
 </div>
 

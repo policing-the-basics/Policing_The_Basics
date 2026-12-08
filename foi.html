@@ -125,6 +125,11 @@
   .stub p{font-size:14px; color:var(--ink-soft); margin:0 0 8px; max-width:70ch;}
   .areahead{font-family:var(--serif); font-weight:500; font-size:24px; margin:0 0 6px;}
   .areahead a{text-decoration:none; border-bottom:1.5px solid var(--amber);}
+  .tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:26px 0 6px;}
+  .tile{display:block; text-decoration:none; color:var(--ink); border:1.5px solid var(--ink); background:var(--paper-raised); padding:16px 16px 14px;}
+  .tile:hover{border-color:var(--teal);}
+  .tile .n{font-family:var(--serif); font-size:40px; line-height:1; color:var(--amber); margin-bottom:8px;}
+  .tile .c{font-size:13.5px; line-height:1.35; color:var(--ink-soft);}
   section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap{padding-left:28px; padding-right:28px;}
   @media (max-width:520px){section.part.wrap, section.findings.wrap, section.tracker.wrap, .pagehead.wrap, .wrap{padding-left:18px; padding-right:18px;} .headline{padding:20px 18px;}}
 </style>
